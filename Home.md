@@ -6,7 +6,7 @@ Welcome to the SpongeBobs_Team-17 wiki!
 # 2 Stand-Up One
 
 
-## 2-1 Survey Questions
+## 2-1 Interview Questions
 
 Previous Attempts:
 
@@ -16,6 +16,8 @@ Previous Attempts:
 * What are your food preferences? 1.Vegetarian 2.Sweets 3. Spicy food 4.Meat
 * You prefer cook by yourself, or eat out? 1. Receipe Recommendations 2. Resturant recommendation 3. Nutritional Composition monitoring 4. Other (Please Enter yours)
 * What features are most important to you in a diet habit app? 1. Calorie tracking 2. Nutrient tracking (e.g., protein, fiber, vitamins) 3. Meal planning and recipes 4. Exercise tracking 5. Goal setting and progress tracking 6. Integration with wearable devices (e.g., Fitbit, Apple Watch)
+
+## 2-2 Interview Results
 
 # 3 Stand-Up Two
 
