@@ -1,6 +1,6 @@
 Welcome to the SpongeBobs_Team-17 wiki!
 
-# 1 Design Proposal
+# 1 Design Proposal (Week 6)
 [3500_Design_Proposal(#17).pptx](https://github.com/UQdeco3500/SpongeBobs_Team-17/files/12602905/3500_Design_Proposal.17.pptx)
 
 # 2 Stand-Up One
