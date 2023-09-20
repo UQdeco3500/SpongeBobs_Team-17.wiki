@@ -19,15 +19,13 @@ Previous Attempts:
 
 ## 2-2 survey Results
 a. Most of the user wish to monitor their diet three to four times a week.<br>
-b. The most of the users wish to use weight data for providing monitor healthy diet habit.  
-***
-
-c. The most interested in feature is Recipe Recommendations./n
-d. Most of the interviewee think Nutrient Content is the most important thing in health diet./n
-e. Interviewee think the weight is the most useful data to detect daily usage of Calroie./n
-f. Most of the people wanna use the app for recipe meal making during all days./n
-e. Most of the interviewee hope body data changes statistical chart./n
-f. App usage days and Body data change range are the most data interviewee want to share with their peers./n
+b. The most of the users wish to use weight data for providing monitor healthy diet habit. <br>
+c. The most interested in feature is Recipe Recommendations.<br>
+d. Most of the interviewee think Nutrient Content is the most important thing in health diet.<br>
+e. Interviewee think the weight is the most useful data to detect daily usage of Calroie.<br>
+f. Most of the people wanna use the app for recipe meal making during all days.<br>
+e. Most of the interviewee hope body data changes statistical chart.<br>
+f. App usage days and Body data change range are the most data interviewee want to share with their peers.<br>
 
 ## 2-3 Low Fidelity Attempts
 
