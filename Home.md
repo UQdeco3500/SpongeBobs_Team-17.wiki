@@ -6,7 +6,7 @@ Welcome to the SpongeBobs_Team-17 wiki!
 # 2 Stand-Up One (Week 9)
 
 
-## 2-1 Interview Questions
+## 2-1 Survey Questions
 
 Previous Attempts:
 
@@ -17,7 +17,15 @@ Previous Attempts:
 * You prefer cook by yourself, or eat out? 1. Receipe Recommendations 2. Resturant recommendation 3. Nutritional Composition monitoring 4. Other (Please Enter yours)
 * What features are most important to you in a diet habit app? 1. Calorie tracking 2. Nutrient tracking (e.g., protein, fiber, vitamins) 3. Meal planning and recipes 4. Exercise tracking 5. Goal setting and progress tracking 6. Integration with wearable devices (e.g., Fitbit, Apple Watch)
 
-## 2-2 Interview Results
+## 2-2 survey Results
+a. Most of the user wish to monitor their diet three to four times a week.
+b. The most of the users wish to use weight data for providing monitor healthy diet habit.
+c. The most interested in feature is Recipe Recommendations.
+d. Most of the interviewee think Nutrient Content is the most important thing in health diet.
+e. Interviewee think the weight is the most useful data to detect daily usage of Calroie.
+f. Most of the people wanna use the app for recipe meal making during all days.
+e. Most of the interviewee hope body data changes statistical chart.
+f. App usage days and Body data change range are the most data interviewee want to share with their peers.
 
 ## 2-3 Low Fidelity Attempts
 
