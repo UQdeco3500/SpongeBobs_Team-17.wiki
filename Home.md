@@ -18,8 +18,10 @@ Previous Attempts:
 * What features are most important to you in a diet habit app? 1. Calorie tracking 2. Nutrient tracking (e.g., protein, fiber, vitamins) 3. Meal planning and recipes 4. Exercise tracking 5. Goal setting and progress tracking 6. Integration with wearable devices (e.g., Fitbit, Apple Watch)
 
 ## 2-2 survey Results
-a. Most of the user wish to monitor their diet three to four times a week.\n
-b. The most of the users wish to use weight data for providing monitor healthy diet habit.\n
+a. Most of the user wish to monitor their diet three to four times a week.<br>
+b. The most of the users wish to use weight data for providing monitor healthy diet habit.  
+***
+
 c. The most interested in feature is Recipe Recommendations./n
 d. Most of the interviewee think Nutrient Content is the most important thing in health diet./n
 e. Interviewee think the weight is the most useful data to detect daily usage of Calroie./n
