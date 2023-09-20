@@ -28,7 +28,7 @@ e. Most of the interviewee hope body data changes statistical chart.<br>
 f. App usage days and Body data change range are the most data interviewee want to share with their peers.<br>
 
 ## 2-3 Low Fidelity Attempts
-
+![](1.jpg)
 # 3 Stand-Up Two
 
 # 4 Design Process
