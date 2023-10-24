@@ -1,6 +1,6 @@
 Welcome to the SpongeBobs_Team-17 wiki!
 
-# 1 Design Proposa
+# 1 Design Proposal
 
 * Slides:
 [Week_6_Presentation_Design_Proposal.pptx](https://github.com/UQdeco3500/SpongeBobs_Team-17/files/13125177/Week_6_Presentation_Design_Proposal.pptx)
