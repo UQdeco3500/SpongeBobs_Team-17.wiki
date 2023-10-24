@@ -14,19 +14,26 @@ To ensure our project does not pose harm to others, we will integrate ethical co
 
 ## Ethical Considerations
 
-`Privacy:` Ensure the secure handling of users' personal health data, making it resistant to potential hacks or breaches. Clearly define policies on who can access the data and how it is used.
+### `Privacy` 
+Ensure the secure handling of users' personal health data, making it resistant to potential hacks or breaches. Clearly define policies on who can access the data and how it is used.
 
-`Informed Consent:` Users should be fully informed about how their data will be used, who will have access to it, and the intention behind sharing it with strangers.
+### `Informed Consent` 
+Users should be fully informed about how their data will be used, who will have access to it, and the intention behind sharing it with strangers.
 
-`Promote Healthy Competition:` Foster a culture of healthy competition without pushing users towards unhealthy practices or compulsive behaviors. Offer guidelines and educational resources on healthy habits and lifestyles.
+### `Promote Healthy Competition` 
+Foster a culture of healthy competition without pushing users towards unhealthy practices or compulsive behaviors. Offer guidelines and educational resources on healthy habits and lifestyles.
 
-`Mental Health Considerations:` Competitions based on health metrics can have psychological implications. Users who consistently rank lower might develop feelings of inadequacy or suffer from self-esteem issues.
+### `Mental Health Considerations` 
+Competitions based on health metrics can have psychological implications. Users who consistently rank lower might develop feelings of inadequacy or suffer from self-esteem issues.
 
-`Protection of Minors:` If the software permits minors to use it, additional measures should be in place to safeguard their data and mental well-being.
+### `Protection of Minors` 
+If the software permits minors to use it, additional measures should be in place to safeguard their data and mental well-being.
 
-`Opt-out and Data Deletion:` Users should have the option to withdraw from competitions and delete their data at any time.
+### `Opt-out and Data Deletion` 
+Users should have the option to withdraw from competitions and delete their data at any time.
 
-`Feedback Mechanism:` Provide a channel for users to report concerns, give feedback, or flag potential harmful content or behaviors.
+### `Feedback Mechanism` 
+Provide a channel for users to report concerns, give feedback, or flag potential harmful content or behaviors.
 
 
 
