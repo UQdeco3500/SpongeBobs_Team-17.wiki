@@ -1,7 +1,17 @@
 Welcome to the SpongeBobs_Team-17 wiki!
 
-# 1 Design Proposal (Week 6)
-* Slides:[3500_Design_Proposal(#17).pptx](https://github.com/UQdeco3500/SpongeBobs_Team-17/files/12602905/3500_Design_Proposal.17.pptx)
+# 1 Design Proposa
+
+* Slides:
+[Week_6_Presentation_Design_Proposal.pptx](https://github.com/UQdeco3500/SpongeBobs_Team-17/files/13125177/Week_6_Presentation_Design_Proposal.pptx)
+
+## Response to presentation feedbacks:
+This project aims to <mark>help ​individuals improve their physical condition<mark> through ​healthy eating patterns using ​scientific and computational methods. It caters to both healthy individuals striving for better fitness and shape, as well as sub-healthy individuals seeking adequate nutrition through various food combinations.<br>
+<br>
+Our target audience is not solely defined by their age. We focus on the fitness community, those seeking to transform their physique through diet, and individuals pursuing dietary changes to maintain their health. Our aim is to develop a superior software that assists users in establishing positive habits and presents them with challenges.
+
+
+
 
 # 2 Stand-Up One (Week 9)
 
