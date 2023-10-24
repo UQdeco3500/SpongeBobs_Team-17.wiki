@@ -6,9 +6,28 @@ Welcome to the SpongeBobs_Team-17 wiki!
 [Week_6_Presentation_Design_Proposal.pptx](https://github.com/UQdeco3500/SpongeBobs_Team-17/files/13125177/Week_6_Presentation_Design_Proposal.pptx)
 
 ## Response to presentation feedbacks:
-This project aims to <mark>help ​individuals improve their physical condition<mark> through ​healthy eating patterns using ​scientific and computational methods. It caters to both healthy individuals striving for better fitness and shape, as well as sub-healthy individuals seeking adequate nutrition through various food combinations.<br>
+This project aims to `help ​individuals improve their physical condition` through ​healthy eating patterns using ​scientific and computational methods. It caters to both healthy individuals striving for better fitness and shape, as well as sub-healthy individuals seeking adequate nutrition through various food combinations.<br>
 <br>
-Our target audience is not solely defined by their age. We focus on the fitness community, those seeking to transform their physique through diet, and individuals pursuing dietary changes to maintain their health. Our aim is to develop a superior software that assists users in establishing positive habits and presents them with challenges.
+Our target audience is not solely defined by their age. We focus on the fitness community, those `seeking to transform their physique through diet`, and individuals `pursuing dietary changes` to maintain their health. Our aim is to develop a superior software that assists users in establishing positive habits and presents them with challenges.<br>
+<br>
+To ensure our project does not pose harm to others, we will integrate ethical considerations at every stage of development. We are committed to a series of evaluations, starting internally within our project team, and culminating in smaller scale external reviews, to rigorously assess the efficacy and ethical integrity of our solutions.
+
+## Ethical Considerations
+
+`Privacy:` Ensure the secure handling of users' personal health data, making it resistant to potential hacks or breaches. Clearly define policies on who can access the data and how it is used.
+
+`Informed Consent:` Users should be fully informed about how their data will be used, who will have access to it, and the intention behind sharing it with strangers.
+
+`Promote Healthy Competition:` Foster a culture of healthy competition without pushing users towards unhealthy practices or compulsive behaviors. Offer guidelines and educational resources on healthy habits and lifestyles.
+
+`Mental Health Considerations:` Competitions based on health metrics can have psychological implications. Users who consistently rank lower might develop feelings of inadequacy or suffer from self-esteem issues.
+
+`Protection of Minors:` If the software permits minors to use it, additional measures should be in place to safeguard their data and mental well-being.
+
+`Opt-out and Data Deletion:` Users should have the option to withdraw from competitions and delete their data at any time.
+
+`Feedback Mechanism:` Provide a channel for users to report concerns, give feedback, or flag potential harmful content or behaviors.
+
 
 
 
