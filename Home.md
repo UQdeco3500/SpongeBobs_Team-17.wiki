@@ -14,25 +14,25 @@ To ensure our project does not pose harm to others, we will integrate ethical co
 
 ## Ethical Considerations
 
-### Privacy
+Privacy<br>
 Ensure the secure handling of users' personal health data, making it resistant to potential hacks or breaches. Clearly define policies on who can access the data and how it is used.
 
-### Informed Consent
+Informed Consent<br>
 Users should be fully informed about how their data will be used, who will have access to it, and the intention behind sharing it with strangers.
 
-### Promote Healthy Competition
+Promote Healthy Competition<br>
 Foster a culture of healthy competition without pushing users towards unhealthy practices or compulsive behaviors. Offer guidelines and educational resources on healthy habits and lifestyles.
 
-### Mental Health Considerations
+Mental Health Considerations<br>
 Competitions based on health metrics can have psychological implications. Users who consistently rank lower might develop feelings of inadequacy or suffer from self-esteem issues.
 
-### Protection of Minors
+Protection of Minors<br>
 If the software permits minors to use it, additional measures should be in place to safeguard their data and mental well-being.
 
-### Opt-out and Data Deletion
+Opt-out and Data Deletion<br>
 Users should have the option to withdraw from competitions and delete their data at any time.
 
-### Feedback Mechanism
+Feedback Mechanism<br>
 Provide a channel for users to report concerns, give feedback, or flag potential harmful content or behaviors.
 
 
@@ -94,6 +94,27 @@ This page is the sketches of each of us low fidelity prototype：[Sketches of ea
 # 3 Stand-Up Two
 ## 3-1 Mid Fidelity Prototype
 Link to the page: [Mid fidelity prototype](https://github.com/UQdeco3500/SpongeBobs_Team-17/wiki/Mid-fidelity-Prototype)
+
+## 3-2 User Testing
+
+We utilize the tink-aloud method to test our project offers a unique and insightful way to understand how users interact with our product. This technique involves participants verbally expressing their thoughts, feelings, and actions while they navigate through our software or use our product in real-time. We followed a detailed plan outlined in several steps:
+
+1. Preparation
+* Objective Setting: We want to test the usibility, understanding of the feature and navigation clearity.
+* A diverse group of users who willing to keep on track their calrorie and body conditions. 
+
+2. Developing Test Scenarios
+* The first time they download the application.
+* When they willing to know what to eat during the meal time.
+* When user are checking on their daily calorie intake and output.
+
+3. Conducting the session
+* Clearly explain to the participant what is the think-aloud method is and how to do it. Emphasize that the test is of the application, not them.
+* Ask participants to start completing the tasks, voicing their thoughts, feelings, and frustrations aloud as they proceed.
+
+4. Observation and Note-Taking
+* Note taking what is being said, how it's being said
+* Pay attention to the confusion and hesitations.
 
 # 4 Design Process
 
