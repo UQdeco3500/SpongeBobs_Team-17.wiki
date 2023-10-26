@@ -63,7 +63,7 @@ Interviewee Privious Experience:<br>
 * What do you think about your health/ your body shape? (0-5)
 * What is your primary goal for using a diet habit app? 1. Loose Weight 2. Gain Weight 3. Keep Health 4. Keep fitness habit
 * What are your food preferences? 1.Vegetarian 2.Sweets 3. Spicy food 4.Meat
-* You prefer cook by yourself, or eat out? 1. Receipe Recommendations 2. Resturant recommendation 3. Nutritional Composition monitoring 4. Other (Please Enter yours)
+* You prefer cook by yourself, or eat out? 1. Receipe Recommendations 2. Resturant recommendation 3. Nutritional Composition monitoring 4. Other
 <br>
 Use of Technology:
 * Have you ever used a mobile application to calculate your daily calorie intake and output?
