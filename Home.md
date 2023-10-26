@@ -73,8 +73,8 @@ This page is the the transcript of Interview:
 This page is the sketches of each of us low fidelity prototype：[Sketches of each member low fidelity prototype](https://github.com/UQdeco3500/SpongeBobs_Team-17/wiki/Sketches-of-each-members-low-fidelity-prototype)
 
 # 3 Stand-Up Two (Week 11)
-## 3-1 Mid Fidelity Prototype
-Link to the page: [Mid fidelity prototype](https://github.com/UQdeco3500/SpongeBobs_Team-17/wiki/Mid-fidelity-Prototype)
+## 3-1 Low Fidelity Prototype
+Link to the page: [Low fidelity prototypes](https://github.com/UQdeco3500/SpongeBobs_Team-17/wiki/Low-fidelity-Prototype)
 
 ## 3-2 User Testing Setting
 
@@ -111,7 +111,7 @@ Following the think-aloud testing method, we observed key areas requiring modifi
 3. Clarity in 'Moments' with Friends: There were some ambiguities noted in the 'moments' feature amongst friends. We acknowledge the need for a more streamlined and clear process in this area. The design will be revised to enhance user understanding and interaction in sharing and viewing these moments.
 
 # 4 Design Process
-
+[This is the page of our Design Process](https://github.com/UQdeco3500/SpongeBobs_Team-17/wiki/Design-Process)
 # 5 Ethical Considerations
 Ethical Considerations
 
