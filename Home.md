@@ -12,29 +12,6 @@ Our target audience is not solely defined by their age. We focus on the fitness 
 <br>
 To ensure our project does not pose harm to others, we will integrate ethical considerations at every stage of development. We are committed to a series of evaluations, starting internally within our project team, and culminating in smaller scale external reviews, to rigorously assess the efficacy and ethical integrity of our solutions.
 
-## Ethical Considerations
-
-Privacy<br>
-Ensure the secure handling of users' personal health data, making it resistant to potential hacks or breaches. Clearly define policies on who can access the data and how it is used.
-
-Informed Consent<br>
-Users should be fully informed about how their data will be used, who will have access to it, and the intention behind sharing it with strangers.
-
-Promote Healthy Competition<br>
-Foster a culture of healthy competition without pushing users towards unhealthy practices or compulsive behaviors. Offer guidelines and educational resources on healthy habits and lifestyles.
-
-Mental Health Considerations<br>
-Competitions based on health metrics can have psychological implications. Users who consistently rank lower might develop feelings of inadequacy or suffer from self-esteem issues.
-
-Protection of Minors<br>
-If the software permits minors to use it, additional measures should be in place to safeguard their data and mental well-being.
-
-Opt-out and Data Deletion<br>
-Users should have the option to withdraw from competitions and delete their data at any time.
-
-Feedback Mechanism<br>
-Provide a channel for users to report concerns, give feedback, or flag potential harmful content or behaviors.
-
 
 
 
@@ -65,13 +42,15 @@ Interviewee Privious Experience:<br>
 * What are your food preferences? 1.Vegetarian 2.Sweets 3. Spicy food 4.Meat
 * You prefer cook by yourself, or eat out? 1. Receipe Recommendations 2. Resturant recommendation 3. Nutritional Composition monitoring 4. Other
 <br>
+
 Use of Technology:
 * Have you ever used a mobile application to calculate your daily calorie intake and output?
 * Why did you stop using these kinds of application?
 * Do you think the current app workflow meet your requirment?
 * What features are most important to you in a diet habit app? 1. Calorie tracking 2. Nutrient tracking (e.g., protein, fiber, vitamins) 3. Meal planning and recipes 4. Exercise tracking 5. Goal setting and progress tracking 6. Integration with wearable devices (e.g., Fitbit, Apple Watch)
 <br>
-Suggestions:
+
+Suggestions:<br>
 * What will make you willing to keep track on your calorie?
 * What other functions do you think is needed?
 
@@ -88,14 +67,16 @@ Suggestions:
 ## 2-5 Details of Survey result
 This page is the outcome data of the survey result: [Survey Outcome Data](https://github.com/UQdeco3500/SpongeBobs_Team-17/wiki/Survey-outcome-data)
 
+##  2-6 Transcript of Interview
+This page is the the transcript of Interview: 
 ## 2-6 Low Fidelity Attempts (For interview, update later)
 This page is the sketches of each of us low fidelity prototype：[Sketches of each member low fidelity prototype](https://github.com/UQdeco3500/SpongeBobs_Team-17/wiki/Sketches-of-each-members-low-fidelity-prototype)
 
-# 3 Stand-Up Two
+# 3 Stand-Up Two (Week 11)
 ## 3-1 Mid Fidelity Prototype
 Link to the page: [Mid fidelity prototype](https://github.com/UQdeco3500/SpongeBobs_Team-17/wiki/Mid-fidelity-Prototype)
 
-## 3-2 User Testing
+## 3-2 User Testing Setting
 
 We utilize the tink-aloud method to test our project offers a unique and insightful way to understand how users interact with our product. This technique involves participants verbally expressing their thoughts, feelings, and actions while they navigate through our software or use our product in real-time. We followed a detailed plan outlined in several steps:
 
@@ -116,9 +97,45 @@ We utilize the tink-aloud method to test our project offers a unique and insight
 * Note taking what is being said, how it's being said
 * Pay attention to the confusion and hesitations.
 
+
+## 3-2 User Testing Result 
+
+In our testing, the majority of users found the prototype to be straightforward and user-friendly. However, all participants felt that the features were somewhat predictable and didn't offer much in terms of surprises. Through extensive discussions with many users, we've brainstormed an exciting new feature. This feature involves competing in a week-long challenge with a stranger, where participants can track and compare their calorie intake and burn. Users have the choice to compete with someone of the same or different gender. This process also allows for communication between participants, enabling them to share fun stories about fitness routines or cooking adventures. Additionally, there's an option to add these strangers as friends within the app. We believe this innovative functionality will not only be more engaging for our users but also serve as a unique selling point for our product.<br><br>
+
+Following the think-aloud testing method, we observed key areas requiring modifications:
+
+1. Navigation Clarity: The navigation in our software seemed to cause some confusion. To assist new users, we plan to integrate explanatory aids or guidance features. This should help clarify navigational elements and improve overall user experience.
+
+2. Innovation in Interaction: Testers felt that the interaction style lacked novelty, appearing more as a compilation of features from different apps, such as food tracking, daily calorie consumption recording, and a ranking system among friends. To infuse more uniqueness and engagement, we're considering the introduction of a weekly calorie challenge with strangers. This addition is aimed at bringing a fresh, competitive edge to the app.
+
+3. Clarity in 'Moments' with Friends: There were some ambiguities noted in the 'moments' feature amongst friends. We acknowledge the need for a more streamlined and clear process in this area. The design will be revised to enhance user understanding and interaction in sharing and viewing these moments.
+
 # 4 Design Process
 
 # 5 Ethical Considerations
+Ethical Considerations
+
+### Privacy
+Ensure the secure handling of users' personal health data, making it resistant to potential hacks or breaches. Clearly define policies on who can access the data and how it is used.
+
+### Informed Consent
+Users should be fully informed about how their data will be used, who will have access to it, and the intention behind sharing it with strangers.
+
+### Promote Healthy Competition
+Foster a culture of healthy competition without pushing users towards unhealthy practices or compulsive behaviors. Offer guidelines and educational resources on healthy habits and lifestyles.
+
+### Mental Health Considerations
+Competitions based on health metrics can have psychological implications. Users who consistently rank lower might develop feelings of inadequacy or suffer from self-esteem issues.
+
+### Protection of Minors
+If the software permits minors to use it, additional measures should be in place to safeguard their data and mental well-being.
+
+### Opt-out and Data Deletion<br>
+Users should have the option to withdraw from competitions and delete their data at any time.
+
+### Feedback Mechanism<br>
+Provide a channel for users to report concerns, give feedback, or flag potential harmful content or behaviors.
+
 
 
 
