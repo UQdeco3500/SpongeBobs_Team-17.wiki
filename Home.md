@@ -68,7 +68,7 @@ Suggestions:<br>
 This page is the outcome data of the survey result: [Survey Outcome Data](https://github.com/UQdeco3500/SpongeBobs_Team-17/wiki/Survey-outcome-data)
 
 ##  2-6 Transcript of Interview
-This page is the the transcript of Interview: 
+This page is the the transcript of Interview: [Transcript of Interview](https://github.com/UQdeco3500/SpongeBobs_Team-17/wiki/Transcript-of-the-Interview)
 ## 2-6 Low Fidelity Attempts (For interview, update later)
 This page is the sketches of each of us low fidelity prototype：[Sketches of each member low fidelity prototype](https://github.com/UQdeco3500/SpongeBobs_Team-17/wiki/Sketches-of-each-members-low-fidelity-prototype)
 
