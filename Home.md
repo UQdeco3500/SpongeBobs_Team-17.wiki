@@ -86,7 +86,7 @@ Suggestions:
 * App usage days and Body data change range are the most data interviewee want to share with their peers.<br>
 
 ## 2-5 Low Fidelity Attempts (For interview, update later)
-This page the sketches of each of us low fidelity prototype：Sketches of each members low fidelity prototype
+This page the sketches of each of us low fidelity prototype：
 
 
 # 3 Stand-Up Two
