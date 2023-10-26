@@ -119,7 +119,7 @@ Link to the Figma: https://www.figma.com/file/VBM8YdcGeTfSd1dIAlkUds/3500?type=d
 <img width="1000" alt="image" src="https://github.com/UQdeco3500/SpongeBobs_Team-17/assets/142583685/2fe27f80-7ad4-4b8a-a9bf-31d753db872f"><br>
 <img width="1000" alt="image" src="https://github.com/UQdeco3500/SpongeBobs_Team-17/assets/142583685/6dc3b73f-369b-403f-b24d-33b269fba5f0">
 
-
+Figma Prototype Link: https://www.canva.com/design/DAFyIpROEmQ/72XO1sVJ_NL_rImN3lYZXw/edit
 
 
 # 6 Design Process
