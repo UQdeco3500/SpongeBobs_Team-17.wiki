@@ -41,18 +41,22 @@ When designing the unique features of our app, we specifically focused on differ
 <img width="235" alt="image" src="https://github.com/UQdeco3500/SpongeBobs_Team-17/assets/142583685/1a367d34-7e8a-4c77-92e9-748c29b5b8fa">
 <img width="235" alt="image" src="https://github.com/UQdeco3500/SpongeBobs_Team-17/assets/142583685/6cfc39d7-d717-4392-b8be-26b64973d15f">
 
-
 2. The changes after ethical consideration<br><br>
 We aspire to foster healthy competition, aiming to enhance users' well-being by amending unhealthy habits. Providing essential educational resources about healthy practices and lifestyles is crucial to this endeavor.
 <img width="235" alt="image" src="https://github.com/UQdeco3500/SpongeBobs_Team-17/assets/142583685/355c58d2-7336-44a2-b007-18deee60eee3">
 
-3. Matching random stranger Function <br><br>
-For a one-week competition, from an ethical standpoint, we've set it up so participants can compete with friends, and there's also an option to compete with strangers. You'll be able to communicate with each other, sharing insights about fitness or other interesting topics.
+3. Ranking with Friends <br><br>
+Compete with friends to compare daily health metrics.
+<img width="236" alt="image" src="https://github.com/UQdeco3500/SpongeBobs_Team-17/assets/142583685/946c2bb7-e524-4883-b3cd-edfe9d8c505d">
+
+4. Matching random stranger Function <br><br>
+After conducting a "think-aloud" test, we discovered that our project still lacked interactive features. For a one-week competition, from an ethical standpoint, we've set it up so participants can compete with friends, and there's also an option to compete with strangers. You'll be able to communicate with each other, sharing insights about fitness or other interesting topics.
 
 
 <img width="235" alt="image" src="https://github.com/UQdeco3500/SpongeBobs_Team-17/assets/142583685/419b3450-6fc9-4b1d-a2c1-ca1480c52e14">
 <img width="235" alt="image" src="https://github.com/UQdeco3500/SpongeBobs_Team-17/assets/142583685/3ed663c9-2436-41f0-a741-fcc45b2c0fec">
 <img width="235" alt="image" src="https://github.com/UQdeco3500/SpongeBobs_Team-17/assets/142583685/6553f8ba-95a8-47bd-b538-54f407c815ac">
+
 
 
 # Reference
