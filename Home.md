@@ -93,7 +93,8 @@ This page is the sketches of each of us low fidelity prototype：[Sketches of ea
 
 # 3 Stand-Up Two
 ## 3-1 Mid Fidelity Prototype
-Link to the page: 
+Link to the page: [Mid fidelity prototype](https://github.com/UQdeco3500/SpongeBobs_Team-17/wiki/Mid-fidelity-Prototype)
+
 # 4 Design Process
 
 # 5 Ethical Considerations
