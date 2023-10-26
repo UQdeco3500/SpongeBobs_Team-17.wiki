@@ -75,3 +75,43 @@ Interviewer: What features are most important to you in a diet habit app? Option
 Interviewee: Nutrient tracking and meal planning are crucial for me. I’d also appreciate features for setting and tracking specific health goals. And sure, integration with my smartwatch would be a big plus!
 
 Interviewer: Fantastic feedback, thank you! Your input will be incredibly helpful in our development process.
+
+# Interview 3
+
+Interviewer: Thank you for joining us today. Have you ever utilized any apps related to fitness or diet habits?
+
+Interviewee: Yes, I've regularly used a fitness app that tracks my workout routines and a separate app for monitoring my diet, mainly focusing on calorie intake.
+
+Interviewer: That's great to hear. On a scale of 0 to 5, how do you feel about your current health or body shape?
+
+Interviewee: I'd rate myself a 3. I'm fairly healthy but still striving to improve certain aspects of my fitness and physique.
+
+Interviewer: Understandable. What's your primary aim in using a diet habit app? Would it be to lose weight, gain weight, maintain health, or sustain a fitness habit?
+
+Interviewee: My goal is mainly to lose a bit of weight and also to maintain a healthier lifestyle overall.
+
+Interviewer: Can you tell us about your food preferences? Do you prefer vegetarian dishes, sweets, spicy foods, or are you more into meats?
+
+Interviewee: I'm generally omnivorous but trying to shift towards more vegetarian options for health reasons.
+
+Interviewer: Interesting. Regarding your eating habits, do you prefer to cook yourself or eat out? Are you looking for recipe recommendations, restaurant recommendations, nutritional content monitoring, or something else?
+
+Interviewee: I prefer cooking at home and I'm always on the lookout for new, healthy recipe ideas. Nutritional content monitoring is also something I'd find very useful.
+
+Interviewer: Great. Have you ever used a mobile app to calculate your daily calorie intake and output?
+
+Interviewee: Yes, once. I used it to track my daily meals and calorie burn after exercises.
+
+Interviewer: And why did you stop using these types of applications?
+
+Interviewee: The app was a bit clunky and not very user-friendly. It made entering data feel more like a chore than a helpful habit.
+
+Interviewer: Do you feel the current apps you've used meet your specific requirements?
+
+Interviewee: Not completely. They either focus too much on exercise or diet, but not both in an integrated way that suits my lifestyle.
+
+Interviewer: Lastly, what features do you think are essential in a diet habit app? Things like calorie tracking, nutrient analysis, meal planning, exercise tracking, goal setting, progress tracking, integration with wearables...?
+
+Interviewee: Definitely meal planning with a focus on nutritional analysis. I'd also appreciate goal setting and progress tracking to keep me motivated. And yes, integration with wearables would be a nice touch for holistic health monitoring.
+
+Interviewer: Thank you for your valuable insights! This information will definitely help us in refining our app.
