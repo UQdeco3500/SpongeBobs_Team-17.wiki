@@ -1,0 +1,6 @@
+![微信图片_20231026192429](https://github.com/UQdeco3500/SpongeBobs_Team-17/assets/142583685/a78d8902-239c-4631-8174-7f7b0b843ada)
+![微信图片_20231026192440](https://github.com/UQdeco3500/SpongeBobs_Team-17/assets/142583685/0dc9309a-9c08-4ac4-affd-431107b81598)
+![微信图片_20231026192444](https://github.com/UQdeco3500/SpongeBobs_Team-17/assets/142583685/855abbba-cd9e-45a2-9a19-2ba141e6c8e3)
+![微信图片_20231026192447](https://github.com/UQdeco3500/SpongeBobs_Team-17/assets/142583685/9e6ded52-b107-4efa-a503-8753ac1fb894)
+![微信图片_20231026192450](https://github.com/UQdeco3500/SpongeBobs_Team-17/assets/142583685/48ba88b0-e82b-4e05-92c9-ea31eaa03643)
+![微信图片_20231026192453](https://github.com/UQdeco3500/SpongeBobs_Team-17/assets/142583685/258da7e6-f828-44ce-bc11-684c03b296fd)
