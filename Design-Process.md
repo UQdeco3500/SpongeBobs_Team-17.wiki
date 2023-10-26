@@ -70,7 +70,7 @@ The limitation here is two-fold: first, the difficulty in monitoring and verifyi
 
 These limitations highlight areas where further development, testing, and innovative solutions are needed to enhance the app's reliability and user experience. Addressing these concerns will be crucial for ensuring the app's success and user engagement in the long term.
 
-4-6 Team Task Allocation
+# 4-6 Team Task Allocation
 1. Interview, survey, sketching, user testing: All members
 
 2. Literature Research: Chen Hu (Kevin), Caiwei Tan
