@@ -5,6 +5,6 @@
 ![WechatIMG218](https://github.com/UQdeco3500/SpongeBobs_Team-17/assets/142583685/409e6904-b409-4483-b39a-b624ee3b5e3d)
 ![WechatIMG216](https://github.com/UQdeco3500/SpongeBobs_Team-17/assets/142583685/7090a196-4634-4ce0-a043-b150c69c5ffe)
 .img{
-length:30%
-width:50%
+length:10%
+width:10%
 }
