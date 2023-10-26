@@ -18,7 +18,7 @@ Throughout the semester, our design process encompassed several key stages:<br>
 * Initially, our app's design was more conventional, focused mainly on tracking nutritional intake and physical activities.
 * Post our "Stand Up 2" innovation phase, we introduced the competition feature, incorporating a social element. This significantly enhanced user engagement, as observed in beta testing.
 
-5. Crafting [sketches](https://github.com/UQdeco3500/SpongeBobs_Team-17/wiki/Sketches-of-each-members-low-fidelity-prototype) and [low-fidelity prototypes](https://github.com/UQdeco3500/SpongeBobs_Team-17/wiki/Mid-fidelity-Prototype) informed by insights and findings from user research.
+5. Crafting [sketches](https://github.com/UQdeco3500/SpongeBobs_Team-17/wiki/Sketches-of-each-members-low-fidelity-prototype) and [low fidelity prototypes](https://github.com/UQdeco3500/SpongeBobs_Team-17/wiki/Low-fidelity-Prototype) informed by insights and findings from user research.
 6. Developing medium-fidelity prototypes.
 7. Executing user testing sessions.
 
