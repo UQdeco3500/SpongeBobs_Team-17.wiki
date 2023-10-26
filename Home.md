@@ -86,10 +86,12 @@ Suggestions:
 * App usage days and Body data change range are the most data interviewee want to share with their peers.<br>
 
 ## 2-5 Low Fidelity Attempts (For interview, update later)
-This page the sketches of each of us low fidelity prototype：[Sketches of each member low fidelity prototype](https://github.com/UQdeco3500/SpongeBobs_Team-17/wiki/Sketches-of-each-members-low-fidelity-prototype)
+This page is the sketches of each of us low fidelity prototype：[Sketches of each member low fidelity prototype](https://github.com/UQdeco3500/SpongeBobs_Team-17/wiki/Sketches-of-each-members-low-fidelity-prototype)
 
-
+## 2-6 Details of Survey result
+This page is the outcome data of the survey result: 
 # 3 Stand-Up Two
+## 3-1 Low Fidelity Prototype
 
 # 4 Design Process
 
