@@ -110,10 +110,16 @@ Following the think-aloud testing method, we observed key areas requiring modifi
 
 3. Clarity in 'Moments' with Friends: There were some ambiguities noted in the 'moments' feature amongst friends. We acknowledge the need for a more streamlined and clear process in this area. The design will be revised to enhance user understanding and interaction in sharing and viewing these moments.
 
-# 4 Design Process
+# 4 Final Trade Show 
+<img width="800" alt="image" src="https://github.com/UQdeco3500/SpongeBobs_Team-17/assets/142583685/737de458-d279-4b73-ba13-4a1dabfc71e3"> <br>
+<img width="1000" alt="image" src="https://github.com/UQdeco3500/SpongeBobs_Team-17/assets/142583685/6dc3b73f-369b-403f-b24d-33b269fba5f0">
+
+
+
+# 5 Design Process
 [This is the page of our Design Process](https://github.com/UQdeco3500/SpongeBobs_Team-17/wiki/Design-Process)
-# 5 Ethical Considerations
-Ethical Considerations
+
+# 6 Ethical Considerations
 
 ### Privacy
 Ensure the secure handling of users' personal health data, making it resistant to potential hacks or breaches. Clearly define policies on who can access the data and how it is used.
