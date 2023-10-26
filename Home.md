@@ -14,25 +14,25 @@ To ensure our project does not pose harm to others, we will integrate ethical co
 
 ## Ethical Considerations
 
-### `Privacy` 
+### Privacy
 Ensure the secure handling of users' personal health data, making it resistant to potential hacks or breaches. Clearly define policies on who can access the data and how it is used.
 
-### `Informed Consent` 
+### Informed Consent
 Users should be fully informed about how their data will be used, who will have access to it, and the intention behind sharing it with strangers.
 
-### `Promote Healthy Competition` 
+### Promote Healthy Competition
 Foster a culture of healthy competition without pushing users towards unhealthy practices or compulsive behaviors. Offer guidelines and educational resources on healthy habits and lifestyles.
 
-### `Mental Health Considerations` 
+### Mental Health Considerations
 Competitions based on health metrics can have psychological implications. Users who consistently rank lower might develop feelings of inadequacy or suffer from self-esteem issues.
 
-### `Protection of Minors` 
+### Protection of Minors
 If the software permits minors to use it, additional measures should be in place to safeguard their data and mental well-being.
 
-### `Opt-out and Data Deletion` 
+### Opt-out and Data Deletion
 Users should have the option to withdraw from competitions and delete their data at any time.
 
-### `Feedback Mechanism` 
+### Feedback Mechanism
 Provide a channel for users to report concerns, give feedback, or flag potential harmful content or behaviors.
 
 
@@ -42,28 +42,51 @@ Provide a channel for users to report concerns, give feedback, or flag potential
 # 2 Stand-Up One (Week 9)
 
 
-## 2-1 Survey Questions
+## 2-1 Research Methods
 
-Previous Attempts:
+### Survey
 
+We use survey as a tool to tap directly into the needs, preferences and experience that our users' want. By deploying surveys, we gain valuable insights that are essential for tailoring our product's design, features, and overall user experience to better meet our audience's demands. Surveys also enable us to gather feedback on user satisfaction and identify areas for improvement, ensuring our product not only meets but exceeds user expectations. This direct line of communication fosters a user-centric approach to development, allowing us to make data-driven decisions that enhance our product's market fit and user engagement.
+
+### Interviews
+
+The reason why we also used interview is it allows us make the conversations more personal, offering a deeper exploration of user feedback and perspectives. This method enable us to reach what user's want, refining product desing, functionality, and for aligning our development strategies more closely with actual user needs and expectations. <br>
+<br>
+Using survey forms allows us to gather quantifiable data, pinpointing features or user experiences that the majority desires. However, interviews delve deeper, refining and fine-tuning specific functionalities in a more detailed manner once they're established.
+
+## 2-2 Survey Questions
+The link lead to our Survey by Google Form: https://docs.google.com/forms/d/e/1FAIpQLSey4oUyCPw_ktr6cPE6JPi2UqgbXJ-St_C7Ab4iXflOfuQ1Lw/viewform
+
+## 2-3 Interview Questions
+Interviewee Privious Experience:<br>
 * Have you ever used any App about fitness/ Diet Habit? What is the type of the application?
-* What do you think about your health/ your body shape (0-5)
+* What do you think about your health/ your body shape? (0-5)
 * What is your primary goal for using a diet habit app? 1. Loose Weight 2. Gain Weight 3. Keep Health 4. Keep fitness habit
 * What are your food preferences? 1.Vegetarian 2.Sweets 3. Spicy food 4.Meat
 * You prefer cook by yourself, or eat out? 1. Receipe Recommendations 2. Resturant recommendation 3. Nutritional Composition monitoring 4. Other (Please Enter yours)
+<br>
+Use of Technology:
+* Have you ever used a mobile application to calculate your daily calorie intake and output?
+* Why did you stop using these kinds of application?
+* Do you think the current app workflow meet your requirment?
 * What features are most important to you in a diet habit app? 1. Calorie tracking 2. Nutrient tracking (e.g., protein, fiber, vitamins) 3. Meal planning and recipes 4. Exercise tracking 5. Goal setting and progress tracking 6. Integration with wearable devices (e.g., Fitbit, Apple Watch)
+<br>
+Suggestions:
+* What will make you willing to keep track on your calorie?
+* What other functions do you think is needed?
 
-## 2-2 survey Results
-a. Most of the user wish to monitor their diet three to four times a week.<br>
-b. The most of the users wish to use weight data for providing monitor healthy diet habit. <br>
-c. The most interested in feature is Recipe Recommendations.<br>
-d. Most of the interviewee think Nutrient Content is the most important thing in health diet.<br>
-e. Interviewee think the weight is the most useful data to detect daily usage of Calroie.<br>
-f. Most of the people wanna use the app for recipe meal making during all days.<br>
-e. Most of the interviewee hope body data changes statistical chart.<br>
-f. App usage days and Body data change range are the most data interviewee want to share with their peers.<br>
+## 2-4 Survey Results
+* Most of the user wish to monitor their diet three to four times a week.<br>
+* The most of the users wish to use weight data for providing monitor healthy diet habit. <br>
+* The most interested in feature is Recipe Recommendations.<br>
+* Most of the interviewee think Nutrient Content is the most important thing in health diet.<br>
+* Interviewee think the weight is the most useful data to detect daily usage of Calroie.<br>
+* Most of the people wanna use the app for recipe meal making during all days.<br>
+* Most of the interviewee hope body data changes statistical chart.<br>
+* App usage days and Body data change range are the most data interviewee want to share with their peers.<br>
 
-## 2-3 Low Fidelity Attempts (Need discuss further)
+## 2-5 Low Fidelity Attempts (For interview, update later)
+This page the sketches of each of us low fidelity prototype：Sketches of each members low fidelity prototype
 <img scr="
 ![WechatIMG218](https://github.com/UQdeco3500/SpongeBobs_Team-17/assets/142583685/51756a54-9af2-4c28-82af-60dc3dc1f0aa)">
 ![WechatIMG220](https://github.com/UQdeco3500/SpongeBobs_Team-17/assets/142583685/ace1d2c6-22fa-45f1-8ef7-773a6f8d328b)
