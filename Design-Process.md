@@ -60,6 +60,10 @@ After conducting a "think-aloud" test, we discovered that our project still lack
 <img width="235" alt="image" src="https://github.com/UQdeco3500/SpongeBobs_Team-17/assets/142583685/3ed663c9-2436-41f0-a741-fcc45b2c0fec">
 <img width="235" alt="image" src="https://github.com/UQdeco3500/SpongeBobs_Team-17/assets/142583685/6553f8ba-95a8-47bd-b538-54f407c815ac">
 
+5. Main Function HTML creating
+
+<img width="1000" alt="image" src="https://github.com/UQdeco3500/SpongeBobs_Team-17/assets/142583685/d0025c9a-df71-4038-8dc2-fc582eb6c17e">
+
 # 4-5 Limitations
 
 `Product Presentation:` Due to the skill limitations within our team, we were unable to fully develop a main function app. We managed to draft a rough outline of the app's appearance using HTML, but this approach falls short of a fully realized, interactive application. This limitation means that while we have a conceptual design, the actual user experience and functionality might differ from our initial vision.<br>
