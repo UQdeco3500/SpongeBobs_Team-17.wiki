@@ -89,7 +89,7 @@ Suggestions:
 This page is the sketches of each of us low fidelity prototype：[Sketches of each member low fidelity prototype](https://github.com/UQdeco3500/SpongeBobs_Team-17/wiki/Sketches-of-each-members-low-fidelity-prototype)
 
 ## 2-6 Details of Survey result
-This page is the outcome data of the survey result: 
+This page is the outcome data of the survey result: [Survey Outcome Data](https://github.com/UQdeco3500/SpongeBobs_Team-17/wiki/Survey-outcome-data)
 # 3 Stand-Up Two
 ## 3-1 Low Fidelity Prototype
 
